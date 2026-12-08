@@ -178,9 +178,9 @@ assert decrypted == plaintext
 
 2. **Use AAD for context binding** — Bind encrypted data to its context:
 
-   ```python
-   aad = f"user:{user_id}:timestamp:{time.time()}".encode()
-   ```
+     ```python
+     aad = f"user:{user_id}:timestamp:{time.time()}".encode()
+     ```
 
 3. **Handle decryption errors** — `InvalidTag` indicates tampering:
 
