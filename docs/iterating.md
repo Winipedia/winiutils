@@ -210,9 +210,9 @@ length = get_len_with_default(gen(), default=10)  # 10
 ## Best Practices
 
 1. **Choose the right executor:**
-   - Use `multiprocess_loop` for CPU-bound tasks
-     (image processing, ML inference)
-   - Use `multithread_loop` for I/O-bound tasks (API calls, file I/O)
+    - Use `multiprocess_loop` for CPU-bound tasks
+      (image processing, ML inference)
+    - Use `multithread_loop` for I/O-bound tasks (API calls, file I/O)
 
 2. **Provide length hints:**
    Pass `process_args_len` for better worker optimization
